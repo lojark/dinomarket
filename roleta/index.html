@@ -262,7 +262,6 @@ body[data-r] .ring{background:linear-gradient(160deg,#202024,#141418)!important;
 .panel{background:#18181c!important;border-color:#2f2f35!important}
 .band,footer{background:#101014!important;border-top:1px solid #2f2f35!important;color:#a1a1aa}
 </style>
-<div style="background:#facc15;color:#1a1300;text-align:center;font:700 13px/1.35 Inter,system-ui,sans-serif;padding:7px 12px">PRÉVIA · a chave Pix ainda é de exemplo, nada é cobrado</div>
 </head>
 <body>
 <section class="band top"><div class="wrap">
@@ -424,7 +423,7 @@ applyR(RK);
 $('rtabs').onclick=e=>{const b=e.target.closest('[data-r]');if(!b||busy||b.dataset.r===RK)return;applyR(b.dataset.r);if(typeof updTix==='function')updTix();updPity();renderPacks();try{history.replaceState(null,'','?r='+RK+location.hash)}catch(x){}};
 
 // ===== CONFIGURAÇÃO DO GIRO =====
-const PIX = {key:'00000000-0000-4000-8000-000000000000', name:'TITANS SLAYER', city:'SAO PAULO'};
+const PIX = {key:'reidosrex2.0@gmail.com', name:'TITANS SLAYER', city:'SAO PAULO'};
 const OWNER_WA='5512981595754';
 const SERVERS = ['Titans Slayer BR Serv'];
 const AGENDA_URL = 'https://script.google.com/macros/s/AKfycbz3sV9Urf1EpAx3gy7jCNcc2p6m_959NQ7FpJgfe1qR-CJaxAZx_Fn--MdywQVknu9-/exec'; // vazio = prévia de teste (não salva nada)
