@@ -450,6 +450,16 @@ footer{background:#101014!important;border-top:1px solid #2f2f35}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
 .hero img.hfree{animation:kb 12s ease-in-out infinite alternate;transform-origin:70% 50%}
 @media(prefers-reduced-motion:reduce){.hero img.hfree{animation:none}}
+
+/* área de cadastro */
+.cadtop{display:inline-flex;align-items:center;gap:6px;border-radius:999px;font-size:13px;font-weight:800;padding:7px 14px;text-decoration:none;color:#fff;background:var(--violet,#dc2626);white-space:nowrap}
+.cadsec{border-top:1px solid var(--line)}.cadsec{border:0}.cadsec .wrap{padding-block:12px 4px;max-width:none}
+.cadbox{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;justify-content:space-between;text-align:left;background:var(--card);border:1px solid var(--violet,#dc2626);border-radius:16px;padding:14px 16px;box-shadow:0 0 24px rgba(220,38,38,.18)}
+.cadbox h2{margin:0;font-size:clamp(20px,2.6vw,26px);text-transform:uppercase}.cadbox h2 em{font-style:normal;color:var(--violet,#dc2626)}
+.cadbox p{margin:0;color:var(--soft);max-width:520px}
+.cadbox a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:12px;background:var(--violet,#dc2626);color:#fff;font-weight:800;font-size:16px;text-decoration:none;flex:none}
+.cadbox .ct{flex:1 1 240px}
+@media(max-width:600px){.cadbox{justify-content:center;text-align:center}.cadbox a{width:100%}}
 </style>
 <div style="background:#facc15;color:#1a1300;text-align:center;font:700 13px/1.35 Inter,system-ui,sans-serif;padding:7px 12px">PRÉVIA · a chave Pix ainda é de exemplo, nada é cobrado</div>
 
@@ -472,6 +482,11 @@ footer{background:#101014!important;border-top:1px solid #2f2f35}
   <div class="dots" id="dots"></div>
 </div></section>
 
+<section class="cadsec" id="cadastro"><div class="wrap"><div class="cadbox">
+  <div class="ct"><h2>Faça seu <em>cadastro</em></h2>
+  <p>Para jogar no servidor Titans Slayer, preencha o cadastro. É rápido e leva só um minuto.</p></div>
+  <a href="https://forms.gle/s2ox9c62VvxE6PH77" target="_blank" rel="noopener">Fazer cadastro</a>
+</div></div></section>
 <nav class="cats"><div class="wrap" id="cats"></div><div class="ftabs" id="ftabs" aria-label="Filtros"></div></nav>
 
 <main class="wrap" id="app">
